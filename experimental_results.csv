@@ -1,0 +1,5 @@
+Scenario,Selected Features,Accuracy,Precision,Recall,F1-Score
+Baseline (No SMOTE),"Area, Item, Year",0.7765,0.7021,0.7765,0.737
+Chi-Square (No SMOTE),"Item, Year",0.7765,0.7021,0.7765,0.737
+Chi-Square (SMOTE),"Item, Year",0.5672,0.8453,0.5672,0.6406
+Baseline (SMOTE),"Area, Item, Year",0.5356,0.8588,0.5356,0.6152
