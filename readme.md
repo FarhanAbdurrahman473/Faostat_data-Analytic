@@ -510,29 +510,17 @@ streamlit run app.py --server.port 8502
 **Project:** Mini Project Penggalian Data (Data Mining)  
 **Semester:** 6  
 **Mata Kuliah:** Penggalian Data  
-**Institusi:** [Nama Universitas]
+
 
 ### Anggota Tim
-- [Nama Mahasiswa 1] - Lead Developer
-- [Nama Mahasiswa 2] - Data Analyst
-- [Nama Mahasiswa 3] - Documentation
+- [ Farhan Abdurrahman ] - Lead Developer
+- [ Ramahan ] - Data Analyst
+
 
 ---
 
-## 📝 License
 
-Project ini adalah academic project. Silakan gunakan untuk keperluan pendidikan dan penelitian.
 
----
-
-## 📞 Contact & Support
-
-Untuk pertanyaan atau bantuan mengenai project:
-- Email: [email address]
-- GitHub Issues: [link ke repository]
-- Discussion Forum: [link jika ada]
-
----
 
 ## 🎉 Terima Kasih
 
